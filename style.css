@@ -260,6 +260,25 @@ body {
     /*     border: 5px solid purple; */
   }
 
+  .recipe-for-success {
+    display: grid;
+    grid-template-columns: repeat(1, 1fr);
+    width: 200px;
+    padding: 25px 5px 0px 5px;
+    margin: 10px;
+    /*     padding-top: 40px; */
+    font-size: 20px;
+    text-align: center;
+    font-weight: bold;
+    color: #82154D;
+    border-style: solid;
+    border-width: 1px;
+    border-color: #5c81a1;
+    border-radius: 25%;
+    background-color: #CEEDCE;
+/*             border: 5px solid blue; */
+  }
+  
   .building-up-marching {
     display: grid;
     grid-template-columns: repeat(1, 1fr);
@@ -584,6 +603,18 @@ body {
 
   /*   -----------------SUBMIT BUTTON ANIMATION END----------------------- */
 
+  .recipe-for-success-more-instruction {
+    color: black;
+    font-size: 20px;
+    font-weight: normal;
+    text-align: center;
+    /*             border: 5px solid yellow; */
+  }
+  
+  .thumbs-up {
+    font-size: 40px;
+  }
+  
   .more-instruction {
     color: black;
     font-size: 16px;
@@ -958,6 +989,25 @@ button:active {
     /*     border: 5px solid orange; */
   }
 
+   .recipe-for-success {
+    display: grid;
+    grid-template-columns: repeat(1, 1fr);
+    width: 200px;
+    padding: 25px 5px 0px 5px;
+    margin: 10px;
+    /*     padding-top: 40px; */
+    font-size: 20px;
+    text-align: center;
+    font-weight: bold;
+  color: #82154D;
+    border-style: solid;
+    border-width: 1px;
+    border-color: #5c81a1;
+    border-radius: 25%;
+    background-color: #CEEDCE;
+/*             border: 5px solid blue; */
+  }
+    
   .building-up-marching {
     display: grid;
     grid-template-columns: repeat(1, 1fr);
@@ -1293,6 +1343,18 @@ button:active {
 
   /*   -----------------SUBMIT BUTTON ANIMATION END----------------------- */
 
+  .recipe-for-success-more-instruction {
+    color: black;
+    font-size: 20px;
+    font-weight: normal;
+    text-align: center;
+    /*             border: 5px solid yellow; */
+  }
+  
+  .thumbs-up {
+    font-size: 40px;
+  }
+  
   .more-instruction {
     color: black;
     font-size: 18px;
@@ -1727,6 +1789,25 @@ video {
     background-color: #ffe58a;
         border: 5px solid pink;
   } */
+  
+   .recipe-for-success {
+    display: grid;
+    grid-template-columns: repeat(1, 1fr);
+   max-width: 200px;
+    padding: 25px 5px 0px 5px;
+    margin: 10px;
+    /*     padding-top: 40px; */
+    font-size: 20px;
+    text-align: center;
+    font-weight: bold;
+     color: #82154D;
+    border-style: solid;
+    border-width: 1px;
+    border-color: #5c81a1;
+    border-radius: 25%;
+    background-color: #CEEDCE;
+/* border: 5px solid blue; */
+  }
 
   .building-up-marching {
     display: grid;
@@ -2050,6 +2131,18 @@ display: none;
 
   /*   -----------------SUBMIT BUTTON ANIMATION END----------------------- */
 
+  .recipe-for-success-more-instruction {
+    color: black;
+    font-size: 20px;
+    font-weight: normal;
+    text-align: center;
+    /*             border: 5px solid yellow; */
+  }
+  
+  .thumbs-up {
+    font-size: 40px;
+  }
+  
   .more-instruction {
     color: black;
     font-size: 16px;
@@ -2472,6 +2565,25 @@ display: none;
     /*      border: 5px solid brown; */
   }
 
+   .recipe-for-success {
+    display: grid;
+    grid-template-columns: repeat(1, 1fr);
+/*     width: 200px; */
+    padding: 25px 5px 0px 5px;
+    margin: 10px;
+    /*     padding-top: 40px; */
+    font-size: 20px;
+    text-align: center;
+    font-weight: bold;
+    color: #82154D;
+    border-style: solid;
+    border-width: 1px;
+    border-color: #5c81a1;
+    border-radius: 25%;
+    background-color: #CEEDCE;
+/*             border: 5px solid blue; */
+  }
+  
   .building-up-marching {
     display: grid;
     grid-template-columns: repeat(1, 1fr);
@@ -2797,6 +2909,18 @@ display: none;
   }
 
   /*   -----------------SUBMIT BUTTON ANIMATION END----------------------- */
+  
+  .recipe-for-success-more-instruction {
+    color: black;
+    font-size: 20px;
+    font-weight: normal;
+    text-align: center;
+    /*             border: 5px solid yellow; */
+  }
+  
+  .thumbs-up {
+    font-size: 40px;
+  }
 
   .more-instruction {
     color: black;
@@ -3476,6 +3600,25 @@ display: none;
     margin: 5px;
 /*     border: 5px solid brown; */
   }
+  
+   .recipe-for-success {
+    display: grid;
+    grid-template-columns: repeat(1, 1fr);
+/*     width: 200px; */
+    padding: 25px 5px 0px 5px;
+    margin: 10px;
+    /*     padding-top: 40px; */
+    font-size: 30px;
+    text-align: center;
+    font-weight: bold;
+ color: #82154D;
+    border-style: solid;
+    border-width: 1px;
+    border-color: #5c81a1;
+    border-radius: 25%;
+    background-color: #CEEDCE;
+/*             border: 5px solid blue; */
+  }
 
   .building-up-marching {
     display: grid;
@@ -3804,6 +3947,18 @@ display: none;
 
   /*   -----------------SUBMIT BUTTON ANIMATION END----------------------- */
 
+  .recipe-for-success-more-instruction {
+    color: black;
+    font-size: 20px;
+    font-weight: normal;
+    text-align: center;
+    /*             border: 5px solid yellow; */
+  }
+  
+  .thumbs-up {
+    font-size: 40px;
+  }
+  
   .more-instruction {
     color: black;
     font-size: 16px;
@@ -4220,6 +4375,25 @@ display: none;
     margin: 5px;
     /*      border: 5px solid brown; */
   }
+  
+   .recipe-for-success {
+    display: grid;
+    grid-template-columns: repeat(1, 1fr);
+/*     width: 200px; */
+    padding: 25px 5px 0px 5px;
+    margin: 10px;
+    /*     padding-top: 40px; */
+    font-size: 30px;
+    text-align: center;
+    font-weight: bold;
+    color: #82154D;
+    border-style: solid;
+    border-width: 1px;
+    border-color: #5c81a1;
+    border-radius: 25%;
+    background-color: #CEEDCE;
+/*             border: 5px solid blue; */
+  }
 
   .building-up-marching {
     display: grid;
@@ -4526,6 +4700,18 @@ display: none;
   }
 
   /*   -----------------SUBMIT BUTTON ANIMATION END----------------------- */
+  
+  .recipe-for-success-more-instruction {
+    color: black;
+    font-size: 20px;
+    font-weight: normal;
+    text-align: center;
+    /*             border: 5px solid yellow; */
+  }
+  
+  .thumbs-up {
+    font-size: 40px;
+  }
 
   .more-instruction {
     color: black;
@@ -4922,6 +5108,25 @@ display: none;
     margin: 5px;
     /*     border: 5px solid brown; */
   }
+  
+   .recipe-for-success {
+    display: grid;
+    grid-template-columns: repeat(1, 1fr);
+/*     width: 200px; */
+    padding: 25px 5px 0px 5px;
+    margin: 10px;
+    /*     padding-top: 40px; */
+    font-size: 35px;
+    text-align: center;
+    font-weight: bold;
+   color: #82154D;
+    border-style: solid;
+    border-width: 1px;
+    border-color: #5c81a1;
+    border-radius: 25%;
+    background-color: #CEEDCE;
+/*             border: 5px solid blue; */
+  }
 
   .building-up-marching {
     display: grid;
@@ -4939,7 +5144,7 @@ display: none;
     border-color: #5c81a1;
     border-radius: 25%;
     background-color: #ffe58a;
-    /*     border: 5px solid pink; */
+/*         border: 5px solid pink; */
   }
 
   .building-up-balancing {
@@ -5227,6 +5432,18 @@ display: none;
   }
 
   /*   -----------------SUBMIT BUTTON ANIMATION END----------------------- */
+  
+  .recipe-for-success-more-instruction {
+    color: black;
+    font-size: 20px;
+    font-weight: normal;
+    text-align: center;
+    /*             border: 5px solid yellow; */
+  }
+  
+  .thumbs-up {
+    font-size: 40px;
+  }
 
   .more-instruction {
     color: black;
@@ -5618,6 +5835,25 @@ display: none;
     margin: 5px;
     /*     border: 5px solid brown; */
   }
+  
+   .recipe-for-success {
+    display: grid;
+    grid-template-columns: repeat(1, 1fr);
+/*     width: 200px; */
+    padding: 25px 5px 0px 5px;
+    margin: 10px;
+    /*     padding-top: 40px; */
+  font-size: 35px;
+    text-align: center;
+    font-weight: bold;
+ color: #82154D;
+    border-style: solid;
+    border-width: 1px;
+    border-color: #5c81a1;
+    border-radius: 25%;
+    background-color: #CEEDCE;
+/*             border: 5px solid blue; */
+  }
 
   .building-up-marching {
     display: grid;
@@ -5934,9 +6170,21 @@ display: none;
 
   /*   -----------------SUBMIT BUTTON ANIMATION END----------------------- */
 
+  .recipe-for-success-more-instruction {
+    color: black;
+    font-size: 20px;
+    font-weight: normal;
+    text-align: center;
+    /*             border: 5px solid yellow; */
+  }
+  
+  .thumbs-up {
+    font-size: 40px;
+  }
+  
   .more-instruction {
     color: black;
-    font-size: 16px;
+    font-size: 20px;
     font-weight: normal;
     text-align: center;
     /*             border: 5px solid yellow; */
