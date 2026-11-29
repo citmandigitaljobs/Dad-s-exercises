@@ -1,3 +1,46 @@
+/* SHAKE THE THUMBS UP */
+
+.thumbs-up {
+  animation: shake 0.5s;
+  animation-iteration-count: 7;
+}
+
+@keyframes shake {
+  0% {
+    transform: translate(1px, 1px) rotate(0deg);
+  }
+  10% {
+    transform: translate(-1px, -2px) rotate(-1deg);
+  }
+  20% {
+    transform: translate(-3px, 0px) rotate(1deg);
+  }
+  30% {
+    transform: translate(3px, 2px) rotate(0deg);
+  }
+  40% {
+    transform: translate(1px, -1px) rotate(1deg);
+  }
+  50% {
+    transform: translate(-1px, 2px) rotate(-1deg);
+  }
+  60% {
+    transform: translate(-3px, 1px) rotate(0deg);
+  }
+  70% {
+    transform: translate(3px, 1px) rotate(-1deg);
+  }
+  80% {
+    transform: translate(-1px, -1px) rotate(1deg);
+  }
+  90% {
+    transform: translate(1px, 2px) rotate(0deg);
+  }
+  100% {
+    transform: translate(1px, -2px) rotate(-1deg);
+  }
+}
+
 /* MOBILE RESPONSIVENESS MOBILE PORTRAIT */
 /* TOPFLEXBOX */
 @media screen and (max-width: 320px) {
@@ -270,15 +313,15 @@ body {
     font-size: 20px;
     text-align: center;
     font-weight: bold;
-    color: #82154D;
+    color: #82154d;
     border-style: solid;
     border-width: 1px;
     border-color: #5c81a1;
     border-radius: 25%;
-    background-color: #CEEDCE;
-/*             border: 5px solid blue; */
+    background-color: #ceedce;
+    /*             border: 5px solid blue; */
   }
-  
+
   .building-up-marching {
     display: grid;
     grid-template-columns: repeat(1, 1fr);
@@ -390,7 +433,7 @@ body {
     border-color: #5c81a1;
     border-radius: 25%;
     background-color: #f3d5a3;
-/*     border: 5px solid pink; */
+    /*     border: 5px solid pink; */
   }
 
   .building-up-calf-raise {
@@ -411,8 +454,8 @@ body {
     background-color: #fc5469;
     /*     border: 5px solid pink; */
   }
-  
-    .building-up-walk-short {
+
+  .building-up-walk-short {
     display: grid;
     grid-template-columns: repeat(1, 1fr);
     width: 200px;
@@ -427,11 +470,11 @@ body {
     border-width: 1px;
     border-color: #5c81a1;
     border-radius: 25%;
-    background-color: #E6E6FA;
+    background-color: #e6e6fa;
     /*     border: 5px solid pink; */
   }
-  
-   .building-up-walk-longer {
+
+  .building-up-walk-longer {
     display: grid;
     grid-template-columns: repeat(1, 1fr);
     width: 200px;
@@ -446,7 +489,7 @@ body {
     border-width: 1px;
     border-color: #5c81a1;
     border-radius: 25%;
-    background-color: #D2B48C;
+    background-color: #d2b48c;
     /*     border: 5px solid pink; */
   }
 
@@ -489,7 +532,7 @@ body {
     /*     height: auto; */
     max-width: 90%;
     border: 2px solid grey;
-/*                 border: 5px solid brown; */
+    /*                 border: 5px solid brown; */
   }
 
   .daily-data-landscape {
@@ -610,11 +653,11 @@ body {
     text-align: center;
     /*             border: 5px solid yellow; */
   }
-  
+
   .thumbs-up {
     font-size: 40px;
   }
-  
+
   .more-instruction {
     color: black;
     font-size: 16px;
@@ -989,7 +1032,7 @@ button:active {
     /*     border: 5px solid orange; */
   }
 
-   .recipe-for-success {
+  .recipe-for-success {
     display: grid;
     grid-template-columns: repeat(1, 1fr);
     width: 200px;
@@ -999,15 +1042,15 @@ button:active {
     font-size: 20px;
     text-align: center;
     font-weight: bold;
-  color: #82154D;
+    color: #82154d;
     border-style: solid;
     border-width: 1px;
     border-color: #5c81a1;
     border-radius: 25%;
-    background-color: #CEEDCE;
-/*             border: 5px solid blue; */
+    background-color: #ceedce;
+    /*             border: 5px solid blue; */
   }
-    
+
   .building-up-marching {
     display: grid;
     grid-template-columns: repeat(1, 1fr);
@@ -1043,7 +1086,7 @@ button:active {
     border-color: #5c81a1;
     border-radius: 25%;
     background-color: #d7b8f3;
-/*     border: 5px solid pink; */
+    /*     border: 5px solid pink; */
   }
 
   .building-up-offset {
@@ -1140,8 +1183,8 @@ button:active {
     background-color: #fc5469;
     /*     border: 5px solid pink; */
   }
-  
-   .building-up-walk-short {
+
+  .building-up-walk-short {
     display: grid;
     grid-template-columns: repeat(1, 1fr);
     width: 200px;
@@ -1156,11 +1199,11 @@ button:active {
     border-width: 1px;
     border-color: #5c81a1;
     border-radius: 25%;
-    background-color: #E6E6FA;
+    background-color: #e6e6fa;
     /*     border: 5px solid pink; */
   }
-  
-   .building-up-walk-longer {
+
+  .building-up-walk-longer {
     display: grid;
     grid-template-columns: repeat(1, 1fr);
     width: 200px;
@@ -1175,7 +1218,7 @@ button:active {
     border-width: 1px;
     border-color: #5c81a1;
     border-radius: 25%;
-    background-color: #D2B48C;
+    background-color: #d2b48c;
     /*     border: 5px solid pink; */
   }
 
@@ -1195,7 +1238,7 @@ button:active {
     border-color: #5c81a1;
     border-radius: 25%;
     background-color: #b5baca;
-/*         border: 5px solid pink; */
+    /*         border: 5px solid pink; */
   }
 
   /*   .checklist {
@@ -1216,7 +1259,7 @@ button:active {
     font-size: 35px;
     font-weight: normal;
     text-align: center;
-/*     border: 5px solid brown; */
+    /*     border: 5px solid brown; */
   }
 
   .daily-data {
@@ -1226,10 +1269,10 @@ button:active {
     display: inline-block;
     justify-content: center;
     height: 380px;
-/*     height: auto; */
+    /*     height: auto; */
     max-width: 100%;
     /*     box-sizing: border-box;. */
-        border: 2px solid green;
+    border: 2px solid green;
   }
 
   .daily-data-landscape {
@@ -1350,11 +1393,11 @@ button:active {
     text-align: center;
     /*             border: 5px solid yellow; */
   }
-  
+
   .thumbs-up {
     font-size: 40px;
   }
-  
+
   .more-instruction {
     color: black;
     font-size: 18px;
@@ -1729,7 +1772,7 @@ video {
     margin: auto;
     row-gap: 10px;
     /*     justify-content: space-between; */
-/*         border: 5px solid green; */
+    /*         border: 5px solid green; */
     border-bottom: 2px solid grey;
   }
 
@@ -1789,24 +1832,24 @@ video {
     background-color: #ffe58a;
         border: 5px solid pink;
   } */
-  
-   .recipe-for-success {
+
+  .recipe-for-success {
     display: grid;
     grid-template-columns: repeat(1, 1fr);
-   max-width: 200px;
+    max-width: 200px;
     padding: 25px 5px 0px 5px;
     margin: 10px;
     /*     padding-top: 40px; */
     font-size: 20px;
     text-align: center;
     font-weight: bold;
-     color: #82154D;
+    color: #82154d;
     border-style: solid;
     border-width: 1px;
     border-color: #5c81a1;
     border-radius: 25%;
-    background-color: #CEEDCE;
-/* border: 5px solid blue; */
+    background-color: #ceedce;
+    /* border: 5px solid blue; */
   }
 
   .building-up-marching {
@@ -1825,7 +1868,7 @@ video {
     border-color: #5c81a1;
     border-radius: 25%;
     background-color: #ffe58a;
-/*     border: 5px solid pink; */
+    /*     border: 5px solid pink; */
   }
 
   .building-up-balancing {
@@ -1941,7 +1984,7 @@ video {
     /*     border: 5px solid pink; */
   }
 
- .building-up-walk-short {
+  .building-up-walk-short {
     display: grid;
     grid-template-columns: repeat(1, 1fr);
     width: 200px;
@@ -1956,11 +1999,11 @@ video {
     border-width: 1px;
     border-color: #5c81a1;
     border-radius: 25%;
-    background-color: #E6E6FA;
+    background-color: #e6e6fa;
     /*     border: 5px solid pink; */
   }
-  
-   .building-up-walk-longer {
+
+  .building-up-walk-longer {
     display: grid;
     grid-template-columns: repeat(1, 1fr);
     width: 200px;
@@ -1975,10 +2018,10 @@ video {
     border-width: 1px;
     border-color: #5c81a1;
     border-radius: 25%;
-    background-color: #D2B48C;
+    background-color: #d2b48c;
     /*     border: 5px solid pink; */
-  }  
-  
+  }
+
   .building-up-slow-days {
     display: grid;
     grid-template-columns: repeat(1, 1fr);
@@ -1995,7 +2038,7 @@ video {
     border-color: #5c81a1;
     border-radius: 25%;
     background-color: #b5baca;
-/*         border: 5px solid red; */
+    /*         border: 5px solid red; */
   }
 
   .repetitions {
@@ -2003,43 +2046,43 @@ video {
     font-size: 40px;
     font-weight: normal;
     text-align: center;
-/*             border: 5px solid blue; */
+    /*             border: 5px solid blue; */
   }
 
   .daily-data {
-/*     display: none; */
-/*         margin: 5px;
+    /*     display: none; */
+    /*         margin: 5px;
         padding: 5px;
           display: flex; */
-        display: inline-block;
+    display: inline-block;
     justify-self: center;
     align-self: center;
     object-fit: contain;
-/*          aspect-ratio: 0.5; */
-        justify-content: center;
-/*         height: auto; */
+    /*          aspect-ratio: 0.5; */
+    justify-content: center;
+    /*         height: auto; */
     height: 400px;
-/*     /*     width: 5px; */
+    /*     /*     width: 5px; */
     border: 2px solid grey;
   }
 
   .daily-data-landscape {
-display: none;
-/*     display: inline-block;
+    display: none;
+    /*     display: inline-block;
     justify-self: center;
     align-self: center;
     object-fit: contain; */
     /*      aspect-ratio: 0.5; */
     /*     justify-content: center; */
     /*     height: auto; */
-/*     width: auto; */
+    /*     width: auto; */
     /*     border: 2px solid grey; */
-/*     border: 5px solid blue; */
+    /*     border: 5px solid blue; */
   }
 
   .checkbox {
     margin: 5px;
-/*     border: 5px solid purple; */
+    /*     border: 5px solid purple; */
   }
 
   /*       -----------------SUBMIT SHAKY BUTTON ANIMATION START----------------------- */
@@ -2138,11 +2181,11 @@ display: none;
     text-align: center;
     /*             border: 5px solid yellow; */
   }
-  
+
   .thumbs-up {
     font-size: 40px;
   }
-  
+
   .more-instruction {
     color: black;
     font-size: 16px;
@@ -2185,7 +2228,7 @@ display: none;
   .checklist {
     font-size: 24px;
     text-align: left;
-/*     border: 5px solid green; */
+    /*     border: 5px solid green; */
   }
 
   /*   .form {
@@ -2267,7 +2310,7 @@ display: none;
     margin: auto;
     /*     row-gap: 10px; */
     justify-content: space-between;
-/*     border: 5px solid orange; */
+    /*     border: 5px solid orange; */
   }
 
   .exercise-tile {
@@ -2538,8 +2581,8 @@ display: none;
     /*     margin: auto; */
     /*     row-gap: 10px; */
     /*     justify-content: space-between; */
-/*     border: 5px solid green; */
-/*     border-bottom: 2px solid grey; */
+    /*     border: 5px solid green; */
+    /*     border-bottom: 2px solid grey; */
   }
 
   .physio {
@@ -2565,25 +2608,25 @@ display: none;
     /*      border: 5px solid brown; */
   }
 
-   .recipe-for-success {
+  .recipe-for-success {
     display: grid;
     grid-template-columns: repeat(1, 1fr);
-/*     width: 200px; */
+    /*     width: 200px; */
     padding: 25px 5px 0px 5px;
     margin: 10px;
     /*     padding-top: 40px; */
     font-size: 20px;
     text-align: center;
     font-weight: bold;
-    color: #82154D;
+    color: #82154d;
     border-style: solid;
     border-width: 1px;
     border-color: #5c81a1;
     border-radius: 25%;
-    background-color: #CEEDCE;
-/*             border: 5px solid blue; */
+    background-color: #ceedce;
+    /*     border: 5px solid blue; */
   }
-  
+
   .building-up-marching {
     display: grid;
     grid-template-columns: repeat(1, 1fr);
@@ -2600,7 +2643,7 @@ display: none;
     border-color: #5c81a1;
     border-radius: 25%;
     background-color: #ffe58a;
-/*     border: 5px solid pink; */
+    /*     border: 5px solid pink; */
   }
 
   .building-up-balancing {
@@ -2715,11 +2758,11 @@ display: none;
     background-color: #fc5469;
     /*     border: 5px solid pink; */
   }
-  
-   .building-up-walk-short {
+
+  .building-up-walk-short {
     display: grid;
     grid-template-columns: repeat(1, 1fr);
-/*     width: 200px; */
+    /*     width: 200px; */
     padding: 25px 5px 0px 5px;
     margin: 10px;
     /*     padding-top: 40px; */
@@ -2731,14 +2774,14 @@ display: none;
     border-width: 1px;
     border-color: #5c81a1;
     border-radius: 25%;
-    background-color: #E6E6FA;
+    background-color: #e6e6fa;
     /*     border: 5px solid pink; */
   }
-  
-   .building-up-walk-longer {
+
+  .building-up-walk-longer {
     display: grid;
     grid-template-columns: repeat(1, 1fr);
-/*     width: 200px; */
+    /*     width: 200px; */
     padding: 25px 5px 0px 5px;
     margin: 10px;
     /*     padding-top: 40px; */
@@ -2750,7 +2793,7 @@ display: none;
     border-width: 1px;
     border-color: #5c81a1;
     border-radius: 25%;
-    background-color: #D2B48C;
+    background-color: #d2b48c;
     /*     border: 5px solid pink; */
   }
 
@@ -2778,15 +2821,15 @@ display: none;
     font-size: 40px;
     font-weight: normal;
     text-align: center;
-/*     border: 5px solid brown; */
+    /*     border: 5px solid brown; */
   }
 
   .daily-data {
-/*     display: none; */
+    /*     display: none; */
     /*     margin: 5px; */
     /*     padding: 5px; */
     /*       display: flex; */
-        display: inline-block;
+    display: inline-block;
     justify-self: center;
     align-self: center;
     object-fit: contain;
@@ -2795,12 +2838,12 @@ display: none;
     /*     height: auto; */
     /*     width: 20px;
     border: 2px solid grey; */
-/*     border: 5px solid brown; */
+    /*     border: 5px solid brown; */
   }
 
   .daily-data-landscape {
-         display: none;
-/*     margin: 5px;
+    display: none;
+    /*     margin: 5px;
     padding: 5px;
     display: flex;
     justify-content: center; */
@@ -2813,12 +2856,12 @@ display: none;
     /*     height: auto; */
     /*     width: max; */
     /*     border: 2px solid grey; */
-/*     border: 5px solid blue; */
+    /*     border: 5px solid blue; */
   }
 
   .checkbox {
     margin: 0px;
-/*     border: 5px solid yellow; */
+    /*     border: 5px solid yellow; */
   }
 
   /*       -----------------SUBMIT SHAKY BUTTON ANIMATION START----------------------- */
@@ -2909,7 +2952,7 @@ display: none;
   }
 
   /*   -----------------SUBMIT BUTTON ANIMATION END----------------------- */
-  
+
   .recipe-for-success-more-instruction {
     color: black;
     font-size: 20px;
@@ -2917,7 +2960,7 @@ display: none;
     text-align: center;
     /*             border: 5px solid yellow; */
   }
-  
+
   .thumbs-up {
     font-size: 40px;
   }
@@ -2935,7 +2978,7 @@ display: none;
     font-size: 18px;
     font-weight: normal;
     text-align: center;
-/*     border: 5px solid green; */
+    /*     border: 5px solid green; */
     padding: 25px;
   }
 
@@ -3573,7 +3616,7 @@ display: none;
     margin-bottom: 25px;
     margin: auto;
     row-gap: 10px;
-/*     border: 5px solid pink; */
+    /*     border: 5px solid pink; */
     border-bottom: 2px solid grey;
   }
 
@@ -3598,26 +3641,26 @@ display: none;
     /*     align: center; */
     padding: 5px;
     margin: 5px;
-/*     border: 5px solid brown; */
+    /*     border: 5px solid brown; */
   }
-  
-   .recipe-for-success {
+
+  .recipe-for-success {
     display: grid;
     grid-template-columns: repeat(1, 1fr);
-/*     width: 200px; */
+    /*     width: 200px; */
     padding: 25px 5px 0px 5px;
     margin: 10px;
     /*     padding-top: 40px; */
     font-size: 30px;
     text-align: center;
     font-weight: bold;
- color: #82154D;
+    color: #82154d;
     border-style: solid;
     border-width: 1px;
     border-color: #5c81a1;
     border-radius: 25%;
-    background-color: #CEEDCE;
-/*             border: 5px solid blue; */
+    background-color: #ceedce;
+    /*             border: 5px solid blue; */
   }
 
   .building-up-marching {
@@ -3751,11 +3794,11 @@ display: none;
     background-color: #fc5469;
     /*     border: 5px solid pink; */
   }
-  
-   .building-up-walk-short {
+
+  .building-up-walk-short {
     display: grid;
     grid-template-columns: repeat(1, 1fr);
-/*     width: 200px; */
+    /*     width: 200px; */
     padding: 25px 5px 0px 5px;
     margin: 10px;
     /*     padding-top: 40px; */
@@ -3767,14 +3810,14 @@ display: none;
     border-width: 1px;
     border-color: #5c81a1;
     border-radius: 25%;
-    background-color: #E6E6FA;
-/*         border: 5px solid pink; */
+    background-color: #e6e6fa;
+    /*         border: 5px solid pink; */
   }
-  
-   .building-up-walk-longer {
+
+  .building-up-walk-longer {
     display: grid;
     grid-template-columns: repeat(1, 1fr);
-/*     width: 200px; */
+    /*     width: 200px; */
     padding: 25px 5px 0px 5px;
     margin: 10px;
     /*     padding-top: 40px; */
@@ -3786,7 +3829,7 @@ display: none;
     border-width: 1px;
     border-color: #5c81a1;
     border-radius: 25%;
-    background-color: #D2B48C;
+    background-color: #d2b48c;
     /*     border: 5px solid pink; */
   }
 
@@ -3817,27 +3860,27 @@ display: none;
     /*     border: 5px solid brown; */
   }
 
-   .daily-data {
-/*     display: none; */
+  .daily-data {
+    /*     display: none; */
     /*     margin: 5px; */
     /*     padding: 5px; */
     /*       display: flex; */
-        display: inline-block;
+    display: inline-block;
     justify-self: center;
     align-self: center;
     object-fit: contain;
-     width: 200px;
+    width: 200px;
     /*          aspect-ratio: 0.5; */
     /*     justify-content: center; */
     /*     height: auto; */
     /*     width: 20px;
     border: 2px solid grey; */
-/*     border: 5px solid brown; */
+    /*     border: 5px solid brown; */
   }
 
   .daily-data-landscape {
-         display: none;
-/*     margin: 5px;
+    display: none;
+    /*     margin: 5px;
     padding: 5px;
     display: flex;
     justify-content: center; */
@@ -3848,16 +3891,16 @@ display: none;
     /*      aspect-ratio: 0.5; */
     /*     justify-content: center; */
     /*     height: auto; */
-/*         width: auto; */
+    /*         width: auto; */
     /*     border: 2px solid grey; */
-/*     border: 5px solid blue; */
+    /*     border: 5px solid blue; */
   }
 
-/*   .checkbox {
+  /*   .checkbox {
     margin: 10px;
     border: 5px solid purple;
   } */
- 
+
   /*       -----------------SUBMIT SHAKY BUTTON ANIMATION START----------------------- */
 
   button {
@@ -3954,17 +3997,17 @@ display: none;
     text-align: center;
     /*             border: 5px solid yellow; */
   }
-  
+
   .thumbs-up {
     font-size: 40px;
   }
-  
+
   .more-instruction {
     color: black;
     font-size: 16px;
     font-weight: normal;
     text-align: center;
-/*     border: 5px solid yellow; */
+    /*     border: 5px solid yellow; */
   }
 
   .slow-days {
@@ -3976,8 +4019,6 @@ display: none;
     /*     padding: 25px; */
   }
 
-
-  
   /*   ----------CHECKLIST START------------------ */
 
   /*   .todays-exercises {
@@ -4086,7 +4127,7 @@ display: none;
     margin: auto;
     row-gap: 10px;
     justify-content: space-between;
-/*         border: 5px solid green; */
+    /*         border: 5px solid green; */
   }
 
   .exercise-tile {
@@ -4375,24 +4416,24 @@ display: none;
     margin: 5px;
     /*      border: 5px solid brown; */
   }
-  
-   .recipe-for-success {
+
+  .recipe-for-success {
     display: grid;
     grid-template-columns: repeat(1, 1fr);
-/*     width: 200px; */
+    /*     width: 200px; */
     padding: 25px 5px 0px 5px;
     margin: 10px;
     /*     padding-top: 40px; */
     font-size: 30px;
     text-align: center;
     font-weight: bold;
-    color: #82154D;
+    color: #82154d;
     border-style: solid;
     border-width: 1px;
     border-color: #5c81a1;
     border-radius: 25%;
-    background-color: #CEEDCE;
-/*             border: 5px solid blue; */
+    background-color: #ceedce;
+    /*             border: 5px solid blue; */
   }
 
   .building-up-marching {
@@ -4526,11 +4567,11 @@ display: none;
     background-color: #fc5469;
     /*     border: 5px solid pink; */
   }
-  
-   .building-up-walk-short {
+
+  .building-up-walk-short {
     display: grid;
     grid-template-columns: repeat(1, 1fr);
-/*     width: 200px; */
+    /*     width: 200px; */
     padding: 25px 5px 0px 5px;
     margin: 10px;
     /*     padding-top: 40px; */
@@ -4542,14 +4583,14 @@ display: none;
     border-width: 1px;
     border-color: #5c81a1;
     border-radius: 25%;
-    background-color: #E6E6FA;
-/*         border: 5px solid pink; */
+    background-color: #e6e6fa;
+    /*         border: 5px solid pink; */
   }
-  
-   .building-up-walk-longer {
+
+  .building-up-walk-longer {
     display: grid;
     grid-template-columns: repeat(1, 1fr);
-/*     width: 200px; */
+    /*     width: 200px; */
     padding: 25px 5px 0px 5px;
     margin: 10px;
     /*     padding-top: 40px; */
@@ -4561,7 +4602,7 @@ display: none;
     border-width: 1px;
     border-color: #5c81a1;
     border-radius: 25%;
-    background-color: #D2B48C;
+    background-color: #d2b48c;
     /*     border: 5px solid pink; */
   }
 
@@ -4589,7 +4630,7 @@ display: none;
     font-size: 40px;
     font-weight: normal;
     text-align: center;
-/*     border: 5px solid brown; */
+    /*     border: 5px solid brown; */
   }
 
   .daily-data {
@@ -4603,13 +4644,13 @@ display: none;
     border: 3px solid grey;
   }
 
-    .daily-data-landscape {
+  .daily-data-landscape {
     display: none;
   }
 
-    .checkbox {
+  .checkbox {
     margin-bottom: 15px;
-/*     border: 5px solid purple; */
+    /*     border: 5px solid purple; */
   }
 
   /*       -----------------SUBMIT SHAKY BUTTON ANIMATION START----------------------- */
@@ -4700,7 +4741,7 @@ display: none;
   }
 
   /*   -----------------SUBMIT BUTTON ANIMATION END----------------------- */
-  
+
   .recipe-for-success-more-instruction {
     color: black;
     font-size: 20px;
@@ -4708,7 +4749,7 @@ display: none;
     text-align: center;
     /*             border: 5px solid yellow; */
   }
-  
+
   .thumbs-up {
     font-size: 40px;
   }
@@ -4718,7 +4759,7 @@ display: none;
     font-size: 20px;
     font-weight: normal;
     text-align: center;
-/*                 border: 5px solid yellow; */
+    /*                 border: 5px solid yellow; */
   }
 
   .slow-days {
@@ -5081,7 +5122,7 @@ display: none;
     margin: auto;
     row-gap: 10px;
     /*     justify-content: space-between; */
-/*         border: 5px solid green; */
+    /*         border: 5px solid green; */
     border-bottom: 2px solid grey;
   }
 
@@ -5108,24 +5149,24 @@ display: none;
     margin: 5px;
     /*     border: 5px solid brown; */
   }
-  
-   .recipe-for-success {
+
+  .recipe-for-success {
     display: grid;
     grid-template-columns: repeat(1, 1fr);
-/*     width: 200px; */
+    /*     width: 200px; */
     padding: 25px 5px 0px 5px;
     margin: 10px;
     /*     padding-top: 40px; */
     font-size: 35px;
     text-align: center;
     font-weight: bold;
-   color: #82154D;
+    color: #82154d;
     border-style: solid;
     border-width: 1px;
     border-color: #5c81a1;
     border-radius: 25%;
-    background-color: #CEEDCE;
-/*             border: 5px solid blue; */
+    background-color: #ceedce;
+    /*             border: 5px solid blue; */
   }
 
   .building-up-marching {
@@ -5144,7 +5185,7 @@ display: none;
     border-color: #5c81a1;
     border-radius: 25%;
     background-color: #ffe58a;
-/*         border: 5px solid pink; */
+    /*         border: 5px solid pink; */
   }
 
   .building-up-balancing {
@@ -5154,7 +5195,7 @@ display: none;
     padding: 25px 5px 0px 5px;
     margin: 10px;
     /*     padding-top: 40px; */
-   font-size: 35px;
+    font-size: 35px;
     text-align: center;
     font-weight: bold;
     color: black;
@@ -5163,7 +5204,7 @@ display: none;
     border-color: #5c81a1;
     border-radius: 25%;
     background-color: #d7b8f3;
-/*     border: 5px solid pink; */
+    /*     border: 5px solid pink; */
   }
 
   .building-up-offset {
@@ -5173,7 +5214,7 @@ display: none;
     padding: 25px 5px 0px 5px;
     margin: 10px;
     /*     padding-top: 40px; */
-      font-size: 35px;
+    font-size: 35px;
     text-align: center;
     font-weight: bold;
     color: black;
@@ -5182,7 +5223,7 @@ display: none;
     border-color: #5c81a1;
     border-radius: 25%;
     background-color: #aacc74;
-/*     border: 5px solid pink; */
+    /*     border: 5px solid pink; */
   }
 
   .building-up-side-movement {
@@ -5192,7 +5233,7 @@ display: none;
     padding: 25px 5px 0px 5px;
     margin: 10px;
     /*     padding-top: 40px; */
-      font-size: 35px;
+    font-size: 35px;
     text-align: center;
     font-weight: bold;
     color: black;
@@ -5210,7 +5251,7 @@ display: none;
     padding: 25px 5px 0px 5px;
     margin: 10px;
     /*     padding-top: 40px; */
-       font-size: 35px;
+    font-size: 35px;
     text-align: center;
     font-weight: bold;
     color: black;
@@ -5248,7 +5289,7 @@ display: none;
     padding: 25px 5px 0px 5px;
     margin: 10px;
     /*     padding-top: 40px; */
-     font-size: 35px;
+    font-size: 35px;
     text-align: center;
     font-weight: bold;
     color: black;
@@ -5259,11 +5300,11 @@ display: none;
     background-color: #fc5469;
     /*     border: 5px solid pink; */
   }
-  
-   .building-up-walk-short {
+
+  .building-up-walk-short {
     display: grid;
     grid-template-columns: repeat(1, 1fr);
-/*     width: 200px; */
+    /*     width: 200px; */
     padding: 25px 5px 0px 5px;
     margin: 10px;
     /*     padding-top: 40px; */
@@ -5275,14 +5316,14 @@ display: none;
     border-width: 1px;
     border-color: #5c81a1;
     border-radius: 25%;
-    background-color: #E6E6FA;
-/*         border: 5px solid pink; */
+    background-color: #e6e6fa;
+    /*         border: 5px solid pink; */
   }
-  
-   .building-up-walk-longer {
+
+  .building-up-walk-longer {
     display: grid;
     grid-template-columns: repeat(1, 1fr);
-/*     width: 200px; */
+    /*     width: 200px; */
     padding: 25px 5px 0px 5px;
     margin: 10px;
     /*     padding-top: 40px; */
@@ -5294,7 +5335,7 @@ display: none;
     border-width: 1px;
     border-color: #5c81a1;
     border-radius: 25%;
-    background-color: #D2B48C;
+    background-color: #d2b48c;
     /*     border: 5px solid pink; */
   }
 
@@ -5314,7 +5355,7 @@ display: none;
     border-color: #5c81a1;
     border-radius: 25%;
     background-color: #b5baca;
-/*     border: 5px solid pink; */
+    /*     border: 5px solid pink; */
   }
 
   .repetitions {
@@ -5322,10 +5363,10 @@ display: none;
     font-size: 45px;
     font-weight: normal;
     text-align: center;
-/*     border: 5px solid green; */
+    /*     border: 5px solid green; */
   }
 
-    .daily-data {
+  .daily-data {
     margin: 5px;
     padding: 5px;
     display: inline-block;
@@ -5336,13 +5377,13 @@ display: none;
     border: 3px solid grey;
   }
 
-    .daily-data-landscape {
+  .daily-data-landscape {
     display: none;
   }
 
-    .checkbox {
+  .checkbox {
     margin: 5px;
-/*         border: 5px solid yellow; */
+    /*         border: 5px solid yellow; */
   }
 
   /*       -----------------SUBMIT SHAKY BUTTON ANIMATION START----------------------- */
@@ -5432,7 +5473,7 @@ display: none;
   }
 
   /*   -----------------SUBMIT BUTTON ANIMATION END----------------------- */
-  
+
   .recipe-for-success-more-instruction {
     color: black;
     font-size: 20px;
@@ -5440,7 +5481,7 @@ display: none;
     text-align: center;
     /*             border: 5px solid yellow; */
   }
-  
+
   .thumbs-up {
     font-size: 40px;
   }
@@ -5471,7 +5512,7 @@ display: none;
     border: 1px solid grey;
   }
 
-/*   .date {
+  /*   .date {
     font-family: "Akatab";
     margin: 15px;
     padding: 10px;
@@ -5797,7 +5838,7 @@ display: none;
 
 /* PHYSIO EXERCISES MOBILE RESPONSIVENESS EXTRA LARGE DEVICE LANDSCAPE START */
 @media screen and (min-width: 1201px) {
-.physio-1 {
+  .physio-1 {
     display: grid;
     /*     grid-template-columns: repeat(2, 1fr); */
     grid-template-columns: repeat(4, 1fr);
@@ -5835,24 +5876,24 @@ display: none;
     margin: 5px;
     /*     border: 5px solid brown; */
   }
-  
-   .recipe-for-success {
+
+  .recipe-for-success {
     display: grid;
     grid-template-columns: repeat(1, 1fr);
-/*     width: 200px; */
+    /*     width: 200px; */
     padding: 25px 5px 0px 5px;
     margin: 10px;
     /*     padding-top: 40px; */
-  font-size: 35px;
+    font-size: 35px;
     text-align: center;
     font-weight: bold;
- color: #82154D;
+    color: #82154d;
     border-style: solid;
     border-width: 1px;
     border-color: #5c81a1;
     border-radius: 25%;
-    background-color: #CEEDCE;
-/*             border: 5px solid blue; */
+    background-color: #ceedce;
+    /*             border: 5px solid blue; */
   }
 
   .building-up-marching {
@@ -5987,10 +6028,10 @@ display: none;
     /*     border: 5px solid pink; */
   }
 
-   .building-up-walk-short {
+  .building-up-walk-short {
     display: grid;
     grid-template-columns: repeat(1, 1fr);
-/*     width: 200px; */
+    /*     width: 200px; */
     padding: 25px 5px 0px 5px;
     margin: 10px;
     /*     padding-top: 40px; */
@@ -6002,14 +6043,14 @@ display: none;
     border-width: 1px;
     border-color: #5c81a1;
     border-radius: 25%;
-    background-color: #E6E6FA;
-/*         border: 5px solid pink; */
+    background-color: #e6e6fa;
+    /*         border: 5px solid pink; */
   }
-  
-   .building-up-walk-longer {
+
+  .building-up-walk-longer {
     display: grid;
     grid-template-columns: repeat(1, 1fr);
-/*     width: 200px; */
+    /*     width: 200px; */
     padding: 25px 5px 0px 5px;
     margin: 10px;
     /*     padding-top: 40px; */
@@ -6021,10 +6062,10 @@ display: none;
     border-width: 1px;
     border-color: #5c81a1;
     border-radius: 25%;
-    background-color: #D2B48C;
+    background-color: #d2b48c;
     /*     border: 5px solid pink; */
   }
-  
+
   .building-up-slow-days {
     display: grid;
     grid-template-columns: repeat(1, 1fr);
@@ -6049,13 +6090,13 @@ display: none;
     font-size: 40px;
     font-weight: normal;
     text-align: center;
-/*         border: 5px solid green; */
+    /*         border: 5px solid green; */
   }
 
-     .daily-data {
-       display: none;
-/*            display: inline-block; */
-/*     margin: 5px;
+  .daily-data {
+    display: none;
+    /*            display: inline-block; */
+    /*     margin: 5px;
     padding: 5px;
     justify-self: center;
     align-self: center;
@@ -6064,22 +6105,20 @@ display: none;
        border: 3px solid grey; */
   }
 
-    .daily-data-landscape {
-   display: inline-block;
-/*           margin: 5px;
+  .daily-data-landscape {
+    display: inline-block;
+    /*           margin: 5px;
     padding: 5px; */
     justify-self: center;
     align-self: center;
     height: auto;
     width: auto;
-       border: 3px solid grey;
+    border: 3px solid grey;
   }
-
-
 
   .checkbox {
     margin: 5px;
-/*         border: 5px solid yellow; */
+    /*         border: 5px solid yellow; */
   }
 
   /*       -----------------SUBMIT SHAKY BUTTON ANIMATION START----------------------- */
@@ -6177,11 +6216,11 @@ display: none;
     text-align: center;
     /*             border: 5px solid yellow; */
   }
-  
+
   .thumbs-up {
     font-size: 40px;
   }
-  
+
   .more-instruction {
     color: black;
     font-size: 20px;
@@ -6195,22 +6234,20 @@ display: none;
     font-size: 25px;
     font-weight: normal;
     text-align: center;
-/*             border: 5px solid green; */
+    /*             border: 5px solid green; */
     padding: 25px;
   }
-  
-
 
   /*   ----------CHECKLIST START------------------ */
 
-/*   .todays-exercises {
+  /*   .todays-exercises {
     margin: 15px;
     padding: 10px;
     text-align: center;
     border: 1px solid grey;
   } */
 
-/*   .date {
+  /*   .date {
     font-family: "Akatab";
     margin: 15px;
     padding: 10px;
@@ -6223,13 +6260,13 @@ display: none;
     border-radius: 6px; 
   } */
 
-/*   .checklist {
+  /*   .checklist {
     font-size: 24px;
     text-align: left;
         border: 5px solid green;
   } */
 
-/*   .form {
+  /*   .form {
     width: 20px;
     height: 20px;
     accent-color: blue;
