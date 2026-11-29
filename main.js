@@ -393,16 +393,28 @@ window.addEventListener("load", function () {
 });
 
 // Thumbs-up shake
-document.getElementById("thumbsUp").addEventListener("click", myFunction1);
+// document.getElementById("thumbsUp").addEventListener("click", myFunction1);
 
-function myFunction1() {
+// function myFunction1() {
+//   document.getElementById("thumbsUp").addEventListener("click", shake);
+// }
+
+// Thumbs-up word reveal
+// document.getElementById("thumbsUp").addEventListener("click", myFunction2);
+
+// function myFunction2() {
+//   document.getElementById("thumbsUp").innerHTML = "We're SO PROUD of you!";
+// }
+
+// Thumbs-up multiple event listeners shake and click
+var x = document.getElementById("thumbsUp");
+x.addEventListener("shake", myFunction);
+x.addEventListener("click", mySecondFunction);
+
+function myFunction() {
   document.getElementById("thumbsUp").addEventListener("click", shake);
 }
 
-// Thumbs-up word reveal
-
-document.getElementById("thumbsUp").addEventListener("click", myFunction2);
-
-function myFunction2() {
+function mySecondFunction() {
   document.getElementById("thumbsUp").innerHTML = "We're SO PROUD of you!";
 }
