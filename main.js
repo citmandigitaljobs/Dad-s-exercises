@@ -219,12 +219,12 @@ span.onclick = function () {
 //     closeAllModals();
 //   }
 // });
- 
+
 // -------------------------------------------------------------
- 
+
 // const form = document.querySelector("#form-submit")
 // const submitButton = document.querySelector("#submit-button")
-// const scriptURL = 'https://script.google.com/macros/s/AKfycbztD4WKkUJMHkFc2-vrWc9-9vm4QGBPvxJop5VZQTf3qDzFq3I4tvo7zJ7vLH9lpBZT/exec' 
+// const scriptURL = 'https://script.google.com/macros/s/AKfycbztD4WKkUJMHkFc2-vrWc9-9vm4QGBPvxJop5VZQTf3qDzFq3I4tvo7zJ7vLH9lpBZT/exec'
 
 // form.addEventListener('submit', e => {
 // submitButton.disabled = true
@@ -239,17 +239,16 @@ span.onclick = function () {
 // alert('Error!', error.message)
 // submitButton.disabled = false
 
-
 // ------------------------------ SUBMIT FORM WITHOUT REDIRECTING TO GOOGLESHEET---------------------
-  window.addEventListener("load", function() {
+window.addEventListener("load", function () {
   const form = document.getElementById("formMarching");
-  form.addEventListener("submit", function(e) {
+  form.addEventListener("submit", function (e) {
     e.preventDefault();
     const data = new FormData(form);
     const action = e.target.action;
     fetch(action, {
-      method: 'POST',
-      body: data,
+      method: "POST",
+      body: data
     });
     // .then(() => {
     //   alert("Success!");
@@ -258,15 +257,15 @@ span.onclick = function () {
 });
 
 // ------------------------------ SUBMIT FORM WITHOUT REDIRECTING TO GOOGLESHEET---------------------
-  window.addEventListener("load", function() {
+window.addEventListener("load", function () {
   const form = document.getElementById("formBalancing");
-  form.addEventListener("submit", function(e) {
+  form.addEventListener("submit", function (e) {
     e.preventDefault();
     const data = new FormData(form);
     const action = e.target.action;
     fetch(action, {
-      method: 'POST',
-      body: data,
+      method: "POST",
+      body: data
     });
     // .then(() => {
     //   alert("Success!");
@@ -274,18 +273,16 @@ span.onclick = function () {
   });
 });
 
-
-
 // ------------------------------ SUBMIT FORM WITHOUT REDIRECTING TO GOOGLESHEET---------------------
-  window.addEventListener("load", function() {
+window.addEventListener("load", function () {
   const form = document.getElementById("formOffset");
-  form.addEventListener("submit", function(e) {
+  form.addEventListener("submit", function (e) {
     e.preventDefault();
     const data = new FormData(form);
     const action = e.target.action;
     fetch(action, {
-      method: 'POST',
-      body: data,
+      method: "POST",
+      body: data
     });
     // .then(() => {
     //   alert("Success!");
@@ -293,17 +290,16 @@ span.onclick = function () {
   });
 });
 
-
 // ------------------------------ SUBMIT FORM WITHOUT REDIRECTING TO GOOGLESHEET---------------------
-  window.addEventListener("load", function() {
+window.addEventListener("load", function () {
   const form = document.getElementById("formSideMovement");
-  form.addEventListener("submit", function(e) {
+  form.addEventListener("submit", function (e) {
     e.preventDefault();
     const data = new FormData(form);
     const action = e.target.action;
     fetch(action, {
-      method: 'POST',
-      body: data,
+      method: "POST",
+      body: data
     });
     // .then(() => {
     //   alert("Success!");
@@ -311,17 +307,16 @@ span.onclick = function () {
   });
 });
 
-
 // ------------------------------ SUBMIT FORM WITHOUT REDIRECTING TO GOOGLESHEET---------------------
-  window.addEventListener("load", function() {
+window.addEventListener("load", function () {
   const form = document.getElementById("formLeanBack");
-  form.addEventListener("submit", function(e) {
+  form.addEventListener("submit", function (e) {
     e.preventDefault();
     const data = new FormData(form);
     const action = e.target.action;
     fetch(action, {
-      method: 'POST',
-      body: data,
+      method: "POST",
+      body: data
     });
     // .then(() => {
     //   alert("Success!");
@@ -330,15 +325,15 @@ span.onclick = function () {
 });
 
 // ------------------------------ SUBMIT FORM WITHOUT REDIRECTING TO GOOGLESHEET---------------------
-  window.addEventListener("load", function() {
+window.addEventListener("load", function () {
   const form = document.getElementById("formBenchPushUps");
-  form.addEventListener("submit", function(e) {
+  form.addEventListener("submit", function (e) {
     e.preventDefault();
     const data = new FormData(form);
     const action = e.target.action;
     fetch(action, {
-      method: 'POST',
-      body: data,
+      method: "POST",
+      body: data
     });
     // .then(() => {
     //   alert("Success!");
@@ -347,15 +342,15 @@ span.onclick = function () {
 });
 
 // ------------------------------ SUBMIT FORM WITHOUT REDIRECTING TO GOOGLESHEET---------------------
-  window.addEventListener("load", function() {
+window.addEventListener("load", function () {
   const form = document.getElementById("formCalfRaise");
-  form.addEventListener("submit", function(e) {
+  form.addEventListener("submit", function (e) {
     e.preventDefault();
     const data = new FormData(form);
     const action = e.target.action;
     fetch(action, {
-      method: 'POST',
-      body: data,
+      method: "POST",
+      body: data
     });
     // .then(() => {
     //   alert("Success!");
@@ -363,38 +358,47 @@ span.onclick = function () {
   });
 });
 
-
 // ------------------------------ SUBMIT FORM WITHOUT REDIRECTING TO GOOGLESHEET---------------------
-  window.addEventListener("load", function() {
+window.addEventListener("load", function () {
   const form = document.getElementById("formWalkShort");
-  form.addEventListener("submit", function(e) {
+  form.addEventListener("submit", function (e) {
     e.preventDefault();
     const data = new FormData(form);
     const action = e.target.action;
     fetch(action, {
-      method: 'POST',
-      body: data,
+      method: "POST",
+      body: data
     });
     // .then(() => {
     //   alert("Success!");
     // })
   });
 });
-
 
 // ------------------------------ SUBMIT FORM WITHOUT REDIRECTING TO GOOGLESHEET---------------------
-  window.addEventListener("load", function() {
+window.addEventListener("load", function () {
   const form = document.getElementById("formWalkLonger");
-  form.addEventListener("submit", function(e) {
+  form.addEventListener("submit", function (e) {
     e.preventDefault();
     const data = new FormData(form);
     const action = e.target.action;
     fetch(action, {
-      method: 'POST',
-      body: data,
+      method: "POST",
+      body: data
     });
     // .then(() => {
     //   alert("Success!");
     // })
   });
 });
+
+// Thumbs-up shake
+document.getElementById("thumbsUp").addEventListener("click", myFunction);
+
+function myFunction() {
+  document.getElementById("thumbsUp").addEventListener("click", shake);
+}
+
+function myFunction() {
+  document.getElementById("thumbsUp").innerHTML = "We're SO PROUD of you!";
+}
