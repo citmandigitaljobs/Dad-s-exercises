@@ -393,12 +393,16 @@ window.addEventListener("load", function () {
 });
 
 // Thumbs-up shake
-document.getElementById("thumbsUp").addEventListener("click", myFunction);
+document.getElementById("thumbsUp").addEventListener("click", myFunction1);
 
-function myFunction() {
+function myFunction1() {
   document.getElementById("thumbsUp").addEventListener("click", shake);
 }
 
-function myFunction() {
+// Thumbs-up word reveal
+
+document.getElementById("thumbsUp").addEventListener("click", myFunction2);
+
+function myFunction2() {
   document.getElementById("thumbsUp").innerHTML = "We're SO PROUD of you!";
 }
