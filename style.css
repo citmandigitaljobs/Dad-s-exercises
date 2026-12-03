@@ -2,7 +2,7 @@
 
 .thumbs-up {
   animation: shake 0.5s;
-  animation-iteration-count: 40;
+  animation-iteration-count: 70;
 }
 
 @keyframes shake {
@@ -4398,8 +4398,8 @@ video {
     grid-template-columns: repeat(3, 1fr);
     grid-auto-columns: auto;
     background-color: white;
-    padding-bottom: 15px;
-    margin-bottom: 25px;
+    padding-bottom: 5px;
+    margin-bottom: 5px;
     margin: auto;
     row-gap: 10px;
     /*     justify-content: space-between; */
@@ -4420,8 +4420,8 @@ video {
     display: grid;
     grid-template-columns: repeat(1, 1fr);
     /*     width: 200px; */
-    padding: 25px 5px 0px 5px;
-    margin: 10px;
+    padding: 5px 0px 0px 0px;
+    margin: 2px;
     /*     padding-top: 40px; */
     font-size: 30px;
     text-align: center;
@@ -4432,15 +4432,15 @@ video {
     border-color: #5c81a1;
     border-radius: 25%;
     background-color: #ceedce;
-    /*             border: 5px solid blue; */
+    /*     border: 5px solid blue; */
   }
 
   .building-up-marching {
     display: grid;
     grid-template-columns: repeat(1, 1fr);
     /*     width: 200px; */
-    padding: 25px 5px 0px 5px;
-    margin: 10px;
+    padding: 5px 0px 0px 0px;
+    margin: 2px;
     /*     padding-top: 40px; */
     font-size: 30px;
     text-align: center;
@@ -4458,8 +4458,8 @@ video {
     display: grid;
     grid-template-columns: repeat(1, 1fr);
     /*     width: 200px; */
-    padding: 25px 5px 0px 5px;
-    margin: 10px;
+    padding: 5px 0px 0px 0px;
+    margin: 2px;
     /*     padding-top: 40px; */
     font-size: 30px;
     text-align: center;
@@ -4477,8 +4477,8 @@ video {
     display: grid;
     grid-template-columns: repeat(1, 1fr);
     /*     width: 200px; */
-    padding: 25px 5px 0px 5px;
-    margin: 10px;
+    padding: 5px 0px 0px 0px;
+    margin: 2px;
     /*     padding-top: 40px; */
     font-size: 30px;
     text-align: center;
@@ -4496,8 +4496,8 @@ video {
     display: grid;
     grid-template-columns: repeat(1, 1fr);
     /*     width: 200px; */
-    padding: 25px 5px 0px 5px;
-    margin: 10px;
+    padding: 5px 0px 0px 0px;
+    margin: 2px;
     /*     padding-top: 40px; */
     font-size: 30px;
     text-align: center;
@@ -4514,8 +4514,8 @@ video {
     display: grid;
     grid-template-columns: repeat(1, 1fr);
     /*     width: 200px; */
-    padding: 25px 5px 0px 5px;
-    margin: 10px;
+    padding: 5px 0px 0px 0px;
+    margin: 2px;
     /*     padding-top: 40px; */
     font-size: 30px;
     text-align: center;
@@ -4533,8 +4533,8 @@ video {
     display: grid;
     grid-template-columns: repeat(1, 1fr);
     /*     width: 200px; */
-    padding: 25px 5px 0px 5px;
-    margin: 10px;
+    padding: 5px 0px 0px 0px;
+    margin: 2px;
     /*     padding-top: 40px; */
     font-size: 30px;
     text-align: center;
@@ -4552,8 +4552,8 @@ video {
     display: grid;
     grid-template-columns: repeat(1, 1fr);
     /*     width: 200px; */
-    padding: 25px 5px 0px 5px;
-    margin: 10px;
+    padding: 5px 0px 0px 0px;
+    margin: 2px;
     /*     padding-top: 40px; */
     font-size: 30px;
     text-align: center;
@@ -4571,8 +4571,8 @@ video {
     display: grid;
     grid-template-columns: repeat(1, 1fr);
     /*     width: 200px; */
-    padding: 25px 5px 0px 5px;
-    margin: 10px;
+    padding: 5px 0px 0px 0px;
+    margin: 2px;
     /*     padding-top: 40px; */
     font-size: 30px;
     text-align: center;
@@ -4590,8 +4590,8 @@ video {
     display: grid;
     grid-template-columns: repeat(1, 1fr);
     /*     width: 200px; */
-    padding: 25px 5px 0px 5px;
-    margin: 10px;
+    padding: 5px 0px 0px 0px;
+    margin: 2px;
     /*     padding-top: 40px; */
     font-size: 30px;
     text-align: center;
@@ -4609,8 +4609,8 @@ video {
     display: grid;
     grid-template-columns: repeat(1, 1fr);
     /*     width: 200px; */
-    padding: 25px 5px 0px 5px;
-    margin: 10px;
+    padding: 5px 0px 0px 0px;
+    margin: 2px;
     /*     padding-top: 40px; */
     font-size: 30px;
     text-align: center;
@@ -4626,7 +4626,7 @@ video {
 
   .repetitions {
     color: black;
-    font-size: 40px;
+    font-size: 25px;
     font-weight: normal;
     text-align: center;
     /*     border: 5px solid brown; */
@@ -5153,8 +5153,8 @@ video {
     display: grid;
     grid-template-columns: repeat(1, 1fr);
     /*     width: 200px; */
-    padding: 25px 5px 0px 5px;
-    margin: 10px;
+    padding: 5px 0px 0px 0px;
+    margin: 2px;
     /*     padding-top: 40px; */
     font-size: 35px;
     text-align: center;
@@ -5165,15 +5165,15 @@ video {
     border-color: #5c81a1;
     border-radius: 25%;
     background-color: #ceedce;
-    /*             border: 5px solid blue; */
+    /*     border: 5px solid blue; */
   }
 
   .building-up-marching {
     display: grid;
     grid-template-columns: repeat(1, 1fr);
     /*     width: 200px; */
-    padding: 25px 5px 0px 5px;
-    margin: 10px;
+    padding: 5px 0px 0px 0px;
+    margin: 2px;
     /*     padding-top: 40px; */
     font-size: 35px;
     text-align: center;
@@ -5191,8 +5191,8 @@ video {
     display: grid;
     grid-template-columns: repeat(1, 1fr);
     /*     width: 200px; */
-    padding: 25px 5px 0px 5px;
-    margin: 10px;
+    padding: 5px 0px 0px 0px;
+    margin: 2px;
     /*     padding-top: 40px; */
     font-size: 35px;
     text-align: center;
@@ -5210,8 +5210,8 @@ video {
     display: grid;
     grid-template-columns: repeat(1, 1fr);
     /*     width: 200px; */
-    padding: 25px 5px 0px 5px;
-    margin: 10px;
+    padding: 5px 0px 0px 0px;
+    margin: 2px;
     /*     padding-top: 40px; */
     font-size: 35px;
     text-align: center;
@@ -5229,8 +5229,8 @@ video {
     display: grid;
     grid-template-columns: repeat(1, 1fr);
     /*     width: 200px; */
-    padding: 25px 5px 0px 5px;
-    margin: 10px;
+    padding: 5px 0px 0px 0px;
+    margin: 2px;
     /*     padding-top: 40px; */
     font-size: 35px;
     text-align: center;
@@ -5247,8 +5247,8 @@ video {
     display: grid;
     grid-template-columns: repeat(1, 1fr);
     /*     width: 200px; */
-    padding: 25px 5px 0px 5px;
-    margin: 10px;
+    padding: 5px 0px 0px 0px;
+    margin: 2px;
     /*     padding-top: 40px; */
     font-size: 35px;
     text-align: center;
@@ -5266,8 +5266,8 @@ video {
     display: grid;
     grid-template-columns: repeat(1, 1fr);
     /*     width: 200px; */
-    padding: 25px 5px 0px 5px;
-    margin: 10px;
+    padding: 5px 0px 0px 0px;
+    margin: 2px;
     /*     padding-top: 40px; */
     font-size: 35px;
     text-align: center;
@@ -5285,8 +5285,8 @@ video {
     display: grid;
     grid-template-columns: repeat(1, 1fr);
     /*     width: 200px; */
-    padding: 25px 5px 0px 5px;
-    margin: 10px;
+    padding: 5px 0px 0px 0px;
+    margin: 2px;
     /*     padding-top: 40px; */
     font-size: 35px;
     text-align: center;
@@ -5304,8 +5304,8 @@ video {
     display: grid;
     grid-template-columns: repeat(1, 1fr);
     /*     width: 200px; */
-    padding: 25px 5px 0px 5px;
-    margin: 10px;
+    padding: 5px 0px 0px 0px;
+    margin: 2px;
     /*     padding-top: 40px; */
     font-size: 30px;
     text-align: center;
@@ -5323,8 +5323,8 @@ video {
     display: grid;
     grid-template-columns: repeat(1, 1fr);
     /*     width: 200px; */
-    padding: 25px 5px 0px 5px;
-    margin: 10px;
+    padding: 5px 0px 0px 0px;
+    margin: 2px;
     /*     padding-top: 40px; */
     font-size: 30px;
     text-align: center;
@@ -5342,8 +5342,8 @@ video {
     display: grid;
     grid-template-columns: repeat(1, 1fr);
     /*     width: 200px; */
-    padding: 25px 5px 0px 5px;
-    margin: 10px;
+    padding: 5px 0px 0px 0px;
+    margin: 2px;
     /*     padding-top: 40px; */
     font-size: 30px;
     text-align: center;
@@ -5359,7 +5359,7 @@ video {
 
   .repetitions {
     color: black;
-    font-size: 45px;
+    font-size: 25px;
     font-weight: normal;
     text-align: center;
     /*     border: 5px solid green; */
@@ -5858,8 +5858,8 @@ video {
     grid-template-columns: repeat(3, 1fr);
     grid-auto-columns: auto;
     background-color: white;
-    padding-bottom: 15px;
-    margin-bottom: 25px;
+    padding-bottom: 5px;
+    margin-bottom: 5px;
     margin: auto;
     row-gap: 10px;
     border-bottom: 2px solid grey;
@@ -5880,8 +5880,8 @@ video {
     display: grid;
     grid-template-columns: repeat(1, 1fr);
     /*     width: 200px; */
-    padding: 25px 5px 0px 5px;
-    margin: 10px;
+    padding: 5px 0px 0px 0px;
+    margin: 2px;
     /*     padding-top: 40px; */
     font-size: 35px;
     text-align: center;
@@ -5892,15 +5892,14 @@ video {
     border-color: #5c81a1;
     border-radius: 25%;
     background-color: #ceedce;
-    /*             border: 5px solid blue; */
+    /*     border: 5px solid blue; */
   }
 
   .building-up-marching {
     display: grid;
     grid-template-columns: repeat(1, 1fr);
-    padding: 5px;
-    /*      border: 5px solid yellow; */
-    margin: 10px;
+    padding: 5px 0px 0px 0px;
+    margin: 2px;
     padding-top: 40px;
     font-size: 35px;
     text-align: center;
@@ -5917,9 +5916,8 @@ video {
   .building-up-balancing {
     display: grid;
     grid-template-columns: repeat(1, 1fr);
-    padding: 5px;
-    /*      border: 5px solid yellow; */
-    margin: 10px;
+    padding: 5px 0px 0px 0px;
+    margin: 2px;
     padding-top: 40px;
     font-size: 35px;
     text-align: center;
@@ -5936,9 +5934,8 @@ video {
   .building-up-offset {
     display: grid;
     grid-template-columns: repeat(1, 1fr);
-    padding: 5px;
-    /*      border: 5px solid yellow; */
-    margin: 10px;
+    padding: 5px 0px 0px 0px;
+    margin: 2px;
     padding-top: 40px;
     font-size: 35px;
     text-align: center;
@@ -5955,9 +5952,8 @@ video {
   .building-up-side-movement {
     display: grid;
     grid-template-columns: repeat(1, 1fr);
-    padding: 5px;
-    /*      border: 5px solid yellow; */
-    margin: 10px;
+    padding: 5px 0px 0px 0px;
+    margin: 2px;
     padding-top: 40px;
     font-size: 35px;
     text-align: center;
@@ -5973,9 +5969,8 @@ video {
   .building-up-lean-back {
     display: grid;
     grid-template-columns: repeat(1, 1fr);
-    padding: 5px;
-    /*      border: 5px solid yellow; */
-    margin: 10px;
+    padding: 5px 0px 0px 0px;
+    margin: 2px;
     padding-top: 40px;
     font-size: 35px;
     text-align: center;
@@ -5992,9 +5987,8 @@ video {
   .building-up-bench-push-ups {
     display: grid;
     grid-template-columns: repeat(1, 1fr);
-    padding: 5px;
-    /*      border: 5px solid yellow; */
-    margin: 10px;
+    padding: 5px 0px 0px 0px;
+    margin: 2px;
     padding-top: 40px;
     font-size: 35px;
     text-align: center;
@@ -6011,9 +6005,8 @@ video {
   .building-up-calf-raise {
     display: grid;
     grid-template-columns: repeat(1, 1fr);
-    padding: 5px;
-    /*      border: 5px solid yellow; */
-    margin: 10px;
+    padding: 5px 0px 0px 0px;
+    margin: 2px;
     padding-top: 40px;
     font-size: 35px;
     text-align: center;
@@ -6031,8 +6024,8 @@ video {
     display: grid;
     grid-template-columns: repeat(1, 1fr);
     /*     width: 200px; */
-    padding: 25px 5px 0px 5px;
-    margin: 10px;
+    padding: 5px 0px 0px 0px;
+    margin: 2px;
     /*     padding-top: 40px; */
     font-size: 30px;
     text-align: center;
@@ -6050,8 +6043,8 @@ video {
     display: grid;
     grid-template-columns: repeat(1, 1fr);
     /*     width: 200px; */
-    padding: 25px 5px 0px 5px;
-    margin: 10px;
+    padding: 5px 0px 0px 0px;
+    margin: 2px;
     /*     padding-top: 40px; */
     font-size: 30px;
     text-align: center;
@@ -6068,9 +6061,8 @@ video {
   .building-up-slow-days {
     display: grid;
     grid-template-columns: repeat(1, 1fr);
-    padding: 5px;
-    /*      border: 5px solid yellow; */
-    margin: 10px;
+    padding: 5px 0px 0px 0px;
+    margin: 2px;
     padding-top: 40px;
     font-size: 35px;
     text-align: center;
@@ -6086,7 +6078,7 @@ video {
 
   .repetitions {
     color: black;
-    font-size: 40px;
+    font-size: 25px;
     font-weight: normal;
     text-align: center;
     /*         border: 5px solid green; */
